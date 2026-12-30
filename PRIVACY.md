@@ -1,6 +1,6 @@
 # Moments — Privacy Policy
 
-_Last updated: 23 October 2026_
+_Last updated: 30 December 2026_
 
 Moments is a Windows game recorder with a Replay Buffer. This policy explains what it does with your data. In short: **everything stays on your PC.**
 
@@ -21,8 +21,9 @@ Moments is a Windows game recorder with a Replay Buffer. This policy explains wh
 - The optional FPS and CPU temperature measurement runs on your PC only. The optional measurement service measures only the game in front of you or the Windows desktop, and only while the overlay is on. Nothing is sent anywhere.
 
 ## Internet connections
-- **Microsoft Store version:** Moments itself makes no internet connections; Microsoft Store handles updates.
+- **Microsoft Store version:** Microsoft Store handles updates. Moments itself connects to the internet only for replies to your messages, as described next.
 - **GitHub version:** Moments checks `github.com/NAMELESSkwt/Moments-Releases` for a newer version and, only when you choose Update, downloads the installer. These requests contain no personal information beyond what any web request contains (such as your IP address, seen by GitHub).
+- **Problems & Ideas:** When you choose "Continue in browser", a Google form opens with what the window showed you: your words, the device information if you left it on (version of Moments, version of Windows, graphics card) and a random reply number. Nothing is sent before you press Submit there. Moments keeps the message and its number on your PC. While a message is in that list, for 90 days at most, Moments reads one public list of replies from Google (`script.google.com`): shortly after it starts, every hour, and when you open the window. It sends neither your message nor its number; Google sees what any web request shows (such as your IP address). Replies in that list are encrypted, and only your number opens yours. A reply you have not read yet stays until you read it.
 
 ## Children
 Moments is not directed at children and collects no data from anyone.
@@ -34,7 +35,7 @@ If this policy changes, the new version will be published on this page. Question
 
 # Moments — سياسة الخصوصية
 
-_آخر تحديث: 23 أكتوبر 2026_
+_آخر تحديث: 30 ديسمبر 2026_
 
 Moments برنامج لتسجيل الألعاب على الويندوز مع Replay Buffer. هذي الصفحة توضّح شنو يسوي البرنامج ببياناتك. باختصار: **كل شي يظل على جهازك.**
 
@@ -55,8 +56,9 @@ Moments برنامج لتسجيل الألعاب على الويندوز مع Re
 - قياس الـFPS وحرارة المعالج يشتغل على جهازك بس. وخدمة القياس الاختيارية تقيس بس اللعبة اللي قدامك أو سطح المكتب، وبس لما يكون العداد شغال. وما ينرسل شي لأي مكان.
 
 ## الاتصال بالإنترنت
-- **نسخة متجر مايكروسوفت:** البرنامج نفسه ما يتصل بالإنترنت، والمتجر هو اللي يحدّثه.
+- **نسخة متجر مايكروسوفت:** المتجر هو الذي يحدّث البرنامج. ولا يتصل Moments نفسه بالإنترنت إلا لقراءة الردود على رسائلك، كما هو موضح أدناه.
 - **نسخة GitHub:** البرنامج يشيّك على `github.com/NAMELESSkwt/Moments-Releases` إذا في نسخة أحدث، وما ينزّل المثبّت إلا إذا أنت اخترت "تحديث". هالطلبات ما فيها أي معلومات شخصية، غير اللي يشوفه أي موقع في أي طلب عادي (مثل عنوان الـIP اللي يشوفه GitHub).
+- **الشكاوى والاقتراحات:** عند اختيار «متابعة في المتصفح» يُفتح نموذج Google وفيه ما عرضته النافذة: رسالتك، ومعلومات الجهاز إن تركتها مفعّلة (إصدار Moments وإصدار ويندوز وكرت الشاشة)، ورقم عشوائي للرد. ولا يُرسل شيء قبل أن تضغط «إرسال» هناك. ويحتفظ Moments بالرسالة ورقمها على جهازك. وما دامت في القائمة رسالة، ولمدة 90 يوماً على الأكثر، يقرأ Moments قائمة عامة واحدة فيها الردود من Google (`script.google.com`): بعد تشغيله بقليل، وكل ساعة، وعند فتح النافذة. ولا يرسل رسالتك ولا رقمها، وترى Google ما يظهر في أي طلب عادي (مثل عنوان الـIP). والردود في تلك القائمة مشفّرة، ولا يفتح ردك إلا رقمك. ويبقى الرد الذي لم تقرأه حتى تقرأه.
 
 ## الأطفال
 البرنامج مو موجّه للأطفال، وما يجمع بيانات من أي أحد.
