@@ -1,26 +1,28 @@
-# Moments — downloads
+# Moments Replay
 
-Moments is a Windows game recorder with a Replay Buffer: H.265 (HEVC), up to 4K at 120 FPS, with system audio and microphone.
-
-This repository only hosts the installer. It contains no source code.
+Moments Replay is a Windows game recorder with a Replay Buffer: H.265 (HEVC), up to 4K, with game sound and microphone.
 
 ## Download
-Open **[Releases](../../releases/latest)** and download `Moments-Setup-<version>.exe`.
+**[Get Moments Replay from the Microsoft Store](https://apps.microsoft.com/detail/9MXQP7K51PT5)**
 
-Requirements: Windows 10/11 x64, an NVIDIA GPU with HEVC encoding, the Microsoft .NET 10 Desktop Runtime (x64).
+The Microsoft Store is the only place to download it for now. Updates come through the Store too.
+If you have an older copy that you installed from this page, it gets no more updates here. Please install it from the Store.
 
-## Updates
-Moments 1.0.4 and later check this repository for new versions (Settings › Updates) and ask before installing.
-Every update carries a signed `update.json`; Moments installs it only if the signature and the installer's SHA-256 match.
+Requirements: Windows 10/11 (64-bit) and an NVIDIA graphics card with HEVC encoding.
+
+[Privacy policy](PRIVACY.md)
 
 ---
 
-## Moments — التحميل
+<div dir="rtl">
 
-Moments برنامج لتسجيل الألعاب على الويندوز مع Replay Buffer: ترميز H.265، لحد 4K و120 فريم، مع صوت الجهاز والمايك.
+## التحميل
 
-هذا المستودع فيه المثبّت بس، وما فيه أي كود.
+**[حمّل Moments Replay من متجر Microsoft](https://apps.microsoft.com/detail/9MXQP7K51PT5)**
 
-**التحميل:** افتح [Releases](../../releases/latest) ونزّل `Moments-Setup-<version>.exe`.
+متجر Microsoft هو المكان الوحيد لتحميل البرنامج حالياً، وتصل التحديثات عبره أيضاً.
+إذا كانت لديك نسخة قديمة ثبّتها من هذه الصفحة، فلن تصلها تحديثات من هنا. يُرجى تثبيت البرنامج من المتجر.
 
-**التحديثات:** من النسخة 1.0.4 وطالع، البرنامج يشيّك على التحديثات بروحه ويسألك قبل لا يثبّت. كل تحديث موقّع، والبرنامج ما يثبّت إلا التحديث اللي توقيعه صحيح.
+[سياسة الخصوصية](PRIVACY.md)
+
+</div>
